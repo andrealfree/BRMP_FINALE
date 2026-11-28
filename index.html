@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1E452B" />
+    <meta
+      name="description"
+      content="Pusat Perakitan dan Modernisasi Pertanian Tanaman Pangan — PMASS, RMPIK, KMP, dan Produksi Benih."
+    />
+    <title>Pusat Perakitan & Modernisasi Pertanian Tanaman Pangan</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Manrope:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten</a>
+
+    <button
+      class="to-top"
+      id="toTop"
+      type="button"
+      aria-label="Kembali ke atas"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 19V5M5 12l7-7 7 7" />
+      </svg>
+    </button>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top">
+        <span class="brand__mark" aria-hidden="true">
+          <img src="icon/brmp.svg" alt="Logo BRMP Tanaman Pangan" />
+        </span>
+        <span class="brand__text">
+          <strong>BRMP</strong>
+          <small>Pusat Perakitan & Modernisasi Tanaman Pangan</small>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="#programs" data-nav="programs">Program</a>
+        <a href="#tentang" data-nav="tentang">Tentang Kami</a>
+        <a href="#ai-lab" data-nav="ai-lab">AI Lab</a>
+        <a href="#kontak" data-nav="kontak">Hubungi Kami</a>
+      </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <div class="view" id="view-dashboard">
+        <header class="hero">
+          <div class="hero__content">
+            <p class="hero__kicker">Kementerian Pertanian Republik Indonesia</p>
+            <h1 class="hero__title">
+              Pusat Perakitan<br />
+              &amp; Modernisasi<br />
+              Pertanian Tanaman Pangan
+            </h1>
+            <p class="hero__description">
+              Pendekatan terpadu untuk perakitan dan pengelolaan tanaman pangan
+              dari persiapan tanam hingga panen di setiap lokasi.
+            </p>
+            <div class="hero__actions">
+              <a
+                class="button button--solid"
+                href="#programs"
+                data-nav="programs"
+              >
+                <span>Lihat Program</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7 17 17 7M17 7H9M17 7v8" />
+                </svg>
+              </a>
+              <a class="button button--line" href="#tentang" data-nav="tentang">
+                <span>Tentang Kami</span>
+              </a>
+            </div>
+          </div>
+        </header>
+
+        <section class="programs" id="programs" aria-labelledby="programsTitle">
+          <div class="programs__inner">
+            <div class="programs__head">
+              <p class="eyebrow">Program</p>
+              <h2 id="programsTitle">Empat program utama.</h2>
+            </div>
+
+            <div class="programs__grid">
+              <button class="program-card" data-program="PMASS" type="button">
+                <span class="program-card__index">01</span>
+                <div class="program-card__body">
+                  <h3 class="program-card__title">PMASS</h3>
+                  <p class="program-card__desc">
+                    Pertanian Modern Agriculture Advance Agriculture perakitan
+                    dan pengelolaan tanaman pangan terpadu.
+                  </p>
+                </div>
+                <span class="program-card__cta">
+                  Jelajahi
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M17 7H9M17 7v8" />
+                  </svg>
+                </span>
+              </button>
+
+              <button class="program-card" data-program="RMPIK" type="button">
+                <span class="program-card__index">02</span>
+                <div class="program-card__body">
+                  <h3 class="program-card__title">RMPIK</h3>
+                  <p class="program-card__desc">
+                    Klinik Modernisasi Pertanian pendampingan dan penerapan
+                    teknologi pertanian modern.
+                  </p>
+                </div>
+                <span class="program-card__cta">
+                  Jelajahi
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M17 7H9M17 7v8" />
+                  </svg>
+                </span>
+              </button>
+
+              <button class="program-card" data-program="KMP" type="button">
+                <span class="program-card__index">03</span>
+                <div class="program-card__body">
+                  <h3 class="program-card__title">KMP</h3>
+                  <p class="program-card__desc">
+                    Kolaborasi Modernisasi Ketahanan sinergi lintas sektor untuk
+                    mempercepat adopsi inovasi pertanian berkelanjutan.
+                  </p>
+                </div>
+                <span class="program-card__cta">
+                  Jelajahi
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M17 7H9M17 7v8" />
+                  </svg>
+                </span>
+              </button>
+
+              <button class="program-card" data-program="PROBEN" type="button">
+                <span class="program-card__index">04</span>
+                <div class="program-card__body">
+                  <h3 class="program-card__title">Produksi Benih</h3>
+                  <p class="program-card__desc">
+                    Penyediaan dan pengelolaan produksi benih tanaman pangan
+                    untuk mendukung ketersediaan benih unggul dan bersertifikat.
+                  </p>
+                </div>
+                <span class="program-card__cta">
+                  Jelajahi
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 17 17 7M17 7H9M17 7v8" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="tentang" aria-labelledby="aboutTitle">
+          <div class="about__grid">
+            <div class="about__intro">
+              <p class="eyebrow">Tentang Kami</p>
+              <h2 id="aboutTitle">
+                Satu alur kerja, dari persiapan tanam sampai panen.
+              </h2>
+              <p class="about__text">
+                BRMP Tanaman Pangan adalah pusat perakitan dan modernisasi
+                pertanian yang berfokus pada percepatan inovasi dan penerapan
+                teknologi tepat guna. Seluruh tahapan budidaya terintegrasi
+                dalam satu alur kerja yang terdokumentasi secara akurat,
+                memungkinkan pemantauan progres yang menyeluruh di setiap
+                wilayah. Dengan dukungan data lapangan dan rekam visual yang
+                terpadu, kami memfasilitasi proses belajar, evaluasi, dan
+                replikasi keberhasilan guna mewujudkan pertanian yang tangguh
+                dan berkelanjutan.
+              </p>
+            </div>
+
+            <div class="about__body">
+              <p class="nav-label">Prinsip kerja</p>
+              <ul class="pillars">
+                <li>
+                  <span class="num">01</span>
+                  <div>
+                    <h3>Inovasi</h3>
+                    <p>
+                      Mendorong adopsi teknologi dan praktik terbaik untuk
+                      meningkatkan produktivitas serta efisiensi usaha tani.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span class="num">02</span>
+                  <div>
+                    <h3>Kolaborasi</h3>
+                    <p>
+                      Membangun sinergi dengan penyuluh, petani, dan pemangku
+                      kepentingan lain agar dampak modernisasi terasa lebih
+                      luas.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span class="num">03</span>
+                  <div>
+                    <h3>Akuntabilitas</h3>
+                    <p>
+                      Menyajikan data dan laporan yang transparan sehingga
+                      setiap tahapan dapat dipertanggungjawabkan secara terbuka.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION AI LAB -->
+        <section
+          class="about"
+          id="ai-lab"
+          style="display: none; background: var(--paper-strong)"
+        >
+          <div class="programs__inner">
+            <div class="programs__head">
+              <p class="eyebrow">Artificial Intelligence Lab</p>
+              <h2>Klasifikasi Permasalahan Pertanian</h2>
+              <p
+                class="about__text"
+                style="max-width: 60ch; margin-bottom: 2rem"
+              >
+                Fitur ini mengimplementasikan Natural Language Processing (NLP)
+                untuk mengklasifikasikan teks permasalahan lapangan secara
+                otomatis. Model dilatih menggunakan TF-IDF dan Naive Bayes
+                dengan akurasi 71.23%.
+              </p>
+            </div>
+
+            <!-- Embed Streamlit -->
+            <div
+              style="
+                border: 1px solid var(--rule);
+                border-radius: var(--r-m);
+                overflow: hidden;
+                margin-bottom: 4rem;
+                background: var(--paper);
+              "
+            >
+              <div
+                style="
+                  background: var(--paper-quiet);
+                  padding: 1rem 1.5rem;
+                  border-bottom: 1px solid var(--rule);
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                "
+              >
+                <span
+                  style="
+                    font-family: var(--font-mono);
+                    font-size: 0.7rem;
+                    font-weight: 600;
+                    color: var(--muted);
+                  "
+                  >LIVE AI DEMO (STREAMLIT)</span
+                >
+                <!-- GANTI URL DI BAWAH DENGAN URL STREAMLIT KAMU -->
+                <a
+                  href="https://8zucntyanwvpnz4sccwuqq.streamlit.app/"
+                  target="_blank"
+                  style="
+                    font-size: 0.7rem;
+                    color: var(--g-700);
+                    text-decoration: underline;
+                  "
+                  >Buka di Tab Baru ↗</a
+                >
+              </div>
+              <!-- GANTI SRC DI BAWAH DENGAN URL STREAMLIT KAMU + ?embed=true -->
+              <iframe
+                src="https://8zucntyanwvpnz4sccwuqq.streamlit.app/?embed=true"
+                style="height: 650px; width: 100%; border: none; display: block"
+                title="Streamlit AI App"
+              ></iframe>
+            </div>
+
+            <!-- Matriks Evaluasi -->
+            <div>
+              <h3
+                style="
+                  font-family: var(--font-display);
+                  font-size: 1.8rem;
+                  margin-bottom: 1rem;
+                "
+              >
+                Matriks Evaluasi Model
+              </h3>
+              <div
+                style="
+                  overflow-x: auto;
+                  border: 1px solid var(--rule);
+                  border-radius: var(--r-s);
+                "
+              >
+                <table
+                  style="
+                    width: 100%;
+                    border-collapse: collapse;
+                    text-align: left;
+                    font-size: 0.85rem;
+                    background: var(--paper-strong);
+                  "
+                >
+                  <thead>
+                    <tr
+                      style="
+                        background: var(--paper-quiet);
+                        border-bottom: 1px solid var(--rule);
+                      "
+                    >
+                      <th style="padding: 1rem">Kategori</th>
+                      <th style="padding: 1rem">Precision</th>
+                      <th style="padding: 1rem">Recall</th>
+                      <th style="padding: 1rem">F1-Score</th>
+                      <th style="padding: 1rem">Support</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Alsintan</td>
+                      <td style="padding: 1rem">0.68</td>
+                      <td style="padding: 1rem">0.95</td>
+                      <td style="padding: 1rem">0.79</td>
+                      <td style="padding: 1rem">20</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Anggaran</td>
+                      <td style="padding: 1rem">0.75</td>
+                      <td style="padding: 1rem">0.88</td>
+                      <td style="padding: 1rem">0.81</td>
+                      <td style="padding: 1rem">17</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Cuaca</td>
+                      <td style="padding: 1rem">0.70</td>
+                      <td style="padding: 1rem">0.86</td>
+                      <td style="padding: 1rem">0.78</td>
+                      <td style="padding: 1rem">22</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Evaluasi</td>
+                      <td style="padding: 1rem">0.33</td>
+                      <td style="padding: 1rem">0.08</td>
+                      <td style="padding: 1rem">0.13</td>
+                      <td style="padding: 1rem">12</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Gulma</td>
+                      <td style="padding: 1rem">0.79</td>
+                      <td style="padding: 1rem">0.69</td>
+                      <td style="padding: 1rem">0.73</td>
+                      <td style="padding: 1rem">16</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Hama</td>
+                      <td style="padding: 1rem">0.70</td>
+                      <td style="padding: 1rem">0.95</td>
+                      <td style="padding: 1rem">0.81</td>
+                      <td style="padding: 1rem">20</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Kebijakan</td>
+                      <td style="padding: 1rem">0.60</td>
+                      <td style="padding: 1rem">0.55</td>
+                      <td style="padding: 1rem">0.57</td>
+                      <td style="padding: 1rem">11</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Kegiatan</td>
+                      <td style="padding: 1rem">0.85</td>
+                      <td style="padding: 1rem">0.73</td>
+                      <td style="padding: 1rem">0.79</td>
+                      <td style="padding: 1rem">15</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid var(--rule)">
+                      <td style="padding: 1rem; font-weight: 600">Tindakan</td>
+                      <td style="padding: 1rem">0.75</td>
+                      <td style="padding: 1rem">0.23</td>
+                      <td style="padding: 1rem">0.35</td>
+                      <td style="padding: 1rem">13</td>
+                    </tr>
+                    <tr
+                      style="
+                        background: var(--paper-quiet);
+                        font-weight: bold;
+                        border-bottom: 1px solid var(--rule);
+                      "
+                    >
+                      <td style="padding: 1rem">Accuracy</td>
+                      <td style="padding: 1rem" colspan="2"></td>
+                      <td style="padding: 1rem">0.71</td>
+                      <td style="padding: 1rem">146</td>
+                    </tr>
+                    <tr
+                      style="background: var(--paper-quiet); font-weight: bold"
+                    >
+                      <td style="padding: 1rem">Macro Avg</td>
+                      <td style="padding: 1rem">0.68</td>
+                      <td style="padding: 1rem">0.66</td>
+                      <td style="padding: 1rem">0.64</td>
+                      <td style="padding: 1rem">146</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p
+                style="
+                  font-size: 0.75rem;
+                  color: var(--muted);
+                  margin-top: 1rem;
+                "
+              >
+                *Model dilatih dengan 146 baris data teks (80% Train, 20% Test)
+                menggunakan Pipeline TF-IDF + Multinomial Naive Bayes
+                (alpha=0.5).
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="view" id="view-program" hidden>
+        <header class="program-hero">
+          <div class="program-hero__inner">
+            <button class="back-link" type="button" id="backBtn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 5l-7 7 7 7" />
+              </svg>
+              <span>Kembali ke Program</span>
+            </button>
+
+            <div class="program-hero__content">
+              <p class="program-hero__kicker" id="programKicker"></p>
+              <h1 class="program-hero__title" id="programTitle"></h1>
+              <p class="program-hero__desc" id="programDesc"></p>
+            </div>
+          </div>
+        </header>
+
+        <section class="explorer is-loading" id="kegiatan">
+          <p class="status" id="status" role="status">
+            <span class="status__spinner" aria-hidden="true"></span>
+            <span class="status__text">Memuat data…</span>
+            <button class="status__retry" id="retryBtn" type="button" hidden>
+              Coba lagi
+            </button>
+          </p>
+
+          <div class="section-topline">
+            <div>
+              <h2>Kegiatan per lokasi</h2>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-label">Pilih Komoditas</p>
+            <div
+              class="kom"
+              id="komTabs"
+              role="tablist"
+              aria-label="Komoditas"
+            ></div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-label">Pilih Lokasi</p>
+            <div
+              class="loc"
+              id="locTabs"
+              role="tablist"
+              aria-label="Lokasi"
+            ></div>
+          </div>
+
+          <div class="stats" id="stats" hidden>
+            <div class="stats__progress">
+              <div class="stats__block">
+                <p class="nav-label">Presentase Kegiatan</p>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span class="progress__fill" id="progFill"></span>
+                  </div>
+                  <span class="progress__val" id="progVal">0%</span>
+                </div>
+              </div>
+
+              <div class="stats__block">
+                <p class="nav-label">Presentase Anggaran</p>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span
+                      class="progress__fill progress__fill--anggaran"
+                      id="budgetFill"
+                    ></span>
+                  </div>
+                  <span class="progress__val" id="budgetPct">0%</span>
+                </div>
+              </div>
+
+              <div class="stats__block">
+                <p class="nav-label">Presentase Target</p>
+                <div class="progress">
+                  <div class="progress__bar">
+                    <span
+                      class="progress__fill progress__fill--target"
+                      id="targetFill"
+                    ></span>
+                  </div>
+                  <span class="progress__val" id="targetPct">0%</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="stats__amounts">
+              <div class="stats__block">
+                <p class="nav-label">Pagu Anggaran</p>
+                <p class="stats__amount" id="paguVal">Rp 0</p>
+              </div>
+              <div class="stats__block">
+                <p class="nav-label">Realisasi Anggaran</p>
+                <p class="stats__amount" id="realisasiVal">Rp 0</p>
+              </div>
+              <div class="stats__block">
+                <p class="nav-label">Target</p>
+                <p class="stats__amount" id="targetVal">0</p>
+              </div>
+              <div class="stats__block">
+                <p class="nav-label">Realisasi Target</p>
+                <p class="stats__amount" id="realisasiTargetVal">0</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="nav-group">
+            <p class="nav-label">Pilih Tahap</p>
+            <div class="rail-wrap">
+              <div
+                class="rail"
+                id="rail"
+                role="tablist"
+                aria-label="Tahap kegiatan"
+              ></div>
+            </div>
+          </div>
+
+          <div class="stage" id="stage" role="tabpanel" tabindex="-1">
+            <div class="stage__body">
+              <p class="stage__count" id="stageCount"></p>
+              <ul class="subs" id="subs"></ul>
+              <p class="empty" id="emptyMsg" hidden>
+                Sub kegiatan untuk tahap ini belum tersedia.
+              </p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer" id="kontak">
+      <div class="footer__main">
+        <p class="eyebrow eyebrow--light">Hubungi Kami</p>
+        <h2>Hubungi kami.</h2>
+        <p class="footer__lead">
+          Ikuti dokumentasi dan kegiatan terbaru melalui kanal resmi kami.
+        </p>
+      </div>
+
+      <nav class="social" aria-label="Media sosial">
+        <a
+          href="https://www.tiktok.com/@brmpkementan"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Tiktok</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M17 7H9M17 7v8" />
+          </svg>
+        </a>
+        <a
+          href="https://www.facebook.com/brmpkementan"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Facebook</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M17 7H9M17 7v8" />
+          </svg>
+        </a>
+        <a
+          href="https://www.youtube.com/@brmpkementanri"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Youtube</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M17 7H9M17 7v8" />
+          </svg>
+        </a>
+        <a
+          href="https://www.instagram.com/brmpkementan"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Instagram</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 17 17 7M17 7H9M17 7v8" />
+          </svg>
+        </a>
+      </nav>
+
+      <p class="footer__note">
+        <span
+          >© <span id="year"></span> Pusat Perakitan & Modernisasi Pertanian
+          Tanaman Pangan · Kementerian Pertanian Republik Indonesia</span
+        >
+      </p>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-label="Pratinjau foto">
+      <div class="lightbox__stage">
+        <img id="lbImg" alt="" />
+        <div class="lightbox__loader" id="lbLoader" aria-hidden="true"></div>
+        <p class="lightbox__error" id="lbError" hidden>
+          Foto tidak dapat dimuat.
+        </p>
+        <button
+          class="lightbox__close"
+          id="lbClose"
+          type="button"
+          aria-label="Tutup pratinjau"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+        <button
+          class="lightbox__nav lightbox__nav--prev"
+          id="lbPrev"
+          type="button"
+          aria-label="Foto sebelumnya"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M15 5l-7 7 7 7" />
+          </svg>
+        </button>
+        <button
+          class="lightbox__nav lightbox__nav--next"
+          id="lbNext"
+          type="button"
+          aria-label="Foto berikutnya"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+        <div class="lightbox__dots" id="lbDots"></div>
+        <div class="lightbox__meta">
+          <span class="lightbox__title" id="lbTitle"></span>
+          <span class="lightbox__counter" id="lbCounter">01 / 01</span>
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
