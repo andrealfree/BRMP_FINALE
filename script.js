@@ -283,8 +283,8 @@ function renderProbenTable(periode) {
     const fisikPct = parseFloat(row.realFisikPct) || 0;
     const angPct = parseFloat(row.realAnggaranPct) || 0;
 
-    const fisikColor = fisikPct >= 80 ? 'var(--g-600)' : (fisikPct >= 50 ? 'var(--g-500)' : '#eab308');
-    const angColor = angPct >= 80 ? 'var(--g-600)' : (angPct >= 50 ? 'var(--g-500)' : '#eab308');
+    const fisikColor = 'var(--g-600)'; 
+    const angColor = 'var(--g-600)';   
 
     const hasDetail = row.masalah || row.tindakLanjut || row.evaluasi || row.keterangan;
     const detailHtml = hasDetail ? `
